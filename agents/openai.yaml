@@ -1,0 +1,4 @@
+interface:
+  display_name: "模型供应商评测"
+  short_description: "自动核验多家模型供应商价格、稳定性、协议兼容与备用路由可行性"
+  default_prompt: "请使用 $model-provider-benchmark 对这些模型供应商进行价格、稳定性和备用路由评测。"
